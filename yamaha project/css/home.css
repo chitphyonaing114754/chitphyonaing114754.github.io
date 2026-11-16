@@ -1,0 +1,265 @@
+@font-face{
+    font-family: "Oswald";
+    src:url(../font/Oswald/Oswald-VariableFont_wght.ttf);
+}
+*{
+    margin:0;
+    padding:0;
+    font-family: "Oswald";
+    box-sizing: border-box;
+}
+body{
+     max-width:100%;
+     margin:0;
+     padding:0;
+}
+/*Start navbar*/
+.nav{
+    width:100%;
+    height:80px;
+    
+}
+.nav_container{
+    display:flex;
+    width:85%;
+    margin:auto;
+    justify-content:space-between;
+}
+.nav_logo{
+    display:flex;
+}
+.nav_logo h2{
+margin-top:18px;
+}
+.nav_img{
+    width:78.5px;
+    height:75px;
+}
+
+.nav_title {
+    margin:24px;
+    text-decoration: none;
+    font-size:24px;
+    color:black;
+}
+.nav_login{
+    text-decoration: none;
+    background-color:black;
+    color:#ffffff;
+    padding:5px 16px 8px;
+    border-radius:10px;
+    margin-left:24px;
+}
+.nav_login:hover{
+background-color:#745fc6;
+color:black;
+}
+
+.nav_text:hover{
+color:#745fc6;
+text-decoration:underline;
+}
+/*End navbar*/
+
+/*Start bunner*/
+.bunner{
+    box-shadow: 0 5px 10px rgba(0,0,0,0.6);
+    height:600px;
+}
+.bunner_img{
+    width:100%;
+    height:600px;
+}
+
+.bunner_container p{
+    margin: 8px 0;
+}
+.bunner_a_tag{
+    background-color:#000000;
+    padding:8px 16px;
+    color:#ffffff;
+    text-decoration: none;
+    font-size: 24px;
+    position:absolute;
+    top:440px;
+    right:440px;
+    border-radius:10px;
+    transition:0.2s;
+}
+.bunner_a_tag:hover{
+    background-color:#8266f1;
+    color:black;
+    transform:translateY(-3px);
+}
+.bunner_foot_hr{
+    height:1px;
+    width:100%;
+    margin-top:16px;
+    background-color:black;
+    border-radius: 5px;
+}
+/*End bunner*/
+
+/*Start item*/
+.products_bar{
+    display:flex;
+    justify-content:center;
+    margin:10px 5px;
+  
+  
+    
+}
+li{
+    padding:5px 20px;
+    list-style:none;
+    font-size: 20px;
+    margin-bottom:5px;
+}
+.products_hr{
+width:800px;
+height:2.5px;
+border:1 solid black;
+background-color:black;
+margin:0 auto;
+margin-bottom:40px;
+
+}
+
+li:hover{
+    text-decoration: underline;
+    text-decoration-color: #745fc6;
+    color:#745fc6;
+}
+.products_display{
+display: flex;
+justify-content: space-around;
+width:100%;
+margin:auto;
+};
+
+.products_img_tag{
+    width:95%;
+    margin:auto;
+    margin-bottom:30px;
+}
+.products_img_all{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:10px;
+}
+.images{
+    width:290px;
+    height:270px;
+    margin-top:20px;
+    border-radius:10px;
+    background-color:#e2e2e2;
+    margin:5px;
+}
+.r2m{
+    background-color:#ffffff;
+}
+.images:hover{
+    filter:brightness(50%);
+}
+
+
+/*End Items*/
+
+/*Start about of products*/
+.aop{
+    width:100%;
+}
+.aop_title h2{
+    color:#745fc6;
+    text-align:center;
+    margin:48px 0 8px;
+}
+.aop_title hr{
+    width:140px;
+    height:2px;
+    background-color:black;
+    margin:auto;
+    margin-bottom:16px;
+}
+.aop_container{
+margin-top:16px;
+}
+.aop_img{
+    width:85%;
+    height:260px;
+    margin:24px auto; 
+}
+.aop_img h3{
+margin:16px 0 8px 8px;
+}
+.aop_img p{
+padding:0 5px;
+margin-bottom:50px;
+width:650px;
+color:black;
+float:right;
+}
+.r15 p{
+   margin-top:20px;
+}
+.aop_img img{
+     float:left;
+     border-radius:5px;
+  
+}
+.aop_foot_hr{
+    width:900px;
+    height:0.5px;
+    background-color:black;
+    margin:auto;
+}
+/*End About of Products*/
+
+/*Start footer*/
+.footer{
+    margin-top:24px;
+ height:370px;
+background-color:black;
+}
+.footer_container{
+   width:95%;
+display: flex;
+justify-content: space-between;
+    margin:auto;
+   padding:24px 36px;
+}
+.footer img{
+width:150px;
+height:80px;
+z-index: 1;
+}
+.footer p{
+    width:340px;
+    color:#ffffff;
+}
+.footer_icons{
+    color:#ffffff;
+    font-size:20px;
+   
+  
+}
+.footer_products h2,p{
+    color:white;
+    margin:8px;
+}
+.footer_products{
+margin-left:80px;
+
+
+}
+.footer_contactUs{
+    color:#ffffff;
+}
+.footer_contactUs p{
+    margin:10px 8px;
+}
+.footer_text{
+    margin:auto;
+    color:#ffffff;
+    padding-bottom:24px;
+}
