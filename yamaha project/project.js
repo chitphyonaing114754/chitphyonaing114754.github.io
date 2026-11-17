@@ -6,11 +6,18 @@ const r6Tag= document.querySelector(".r6");
 const r2mTag= document.querySelector(".r2m1");
 const r15Tag= document.querySelector(".r15");
 const rs200Tag= document.querySelector(".rs200");
+
+
+
+
+
 /*r6 section */
 const productsR6 =document.createElement("div");
 const r6_1 =document.createElement("img");
 r6_1.src = "images/R6-1.jpg";
 r6_1.classList.add("images");
+r6_1.classList.add("img_container");
+
 const r6_2 =document.createElement("img");
 r6_2.src = "images/R6-2.jpg";
 r6_2.classList.add("images");
@@ -30,6 +37,8 @@ r6_5.classList.add("images");
 productsR6.append(r6_1,r6_2,r6_3,r6_4,r6_5);
 /*r6 section */
 
+
+
 /*r2m Section */
 const productsR2m =document.createElement("div");
 const r2m_1 = document.createElement("img");
@@ -48,6 +57,8 @@ r2m_3.src="images/R2M-4.jpeg";
 
 productsR2m.append(r2m_1,r2m_2,r2m_3)
 /*r2m Section */
+
+/*R15 Section */
 const productsR15 =document.createElement("div");
 const r15_1=document.createElement("img");
 r15_1.classList.add("images");
@@ -62,7 +73,10 @@ r15_3.classList.add("images");
 r15_3.src = "images/R15.avif";
 
 productsR15.append(r15_1,r15_2,r15_3);
+/*r15 Section End */
 
+
+/*rs200 section*/
 const productsRs200 =document.createElement("div");
     const rs200_1 =document.createElement("img");
     rs200_1.classList.add("images");
@@ -78,7 +92,7 @@ const productsRs200 =document.createElement("div");
     rs200_3.src="images/RS200-3.jpg";
 
     productsRs200.append(rs200_1,rs200_2,rs200_3);
-
+/*rs-200 Section */
 
 let showProductsBox=document.createElement("div");
 r6Tag.addEventListener("click",()=>{
