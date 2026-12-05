@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Storage</title>
+    <style>
+        body{
+            background-color:darkslategrey;
+        }
+    </style>
+</head>
+<body>
+    <form action="" id="new">
+        <h3>New Registor</h3>
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name">
+        <br><br>
+
+        <label for="age">Age</label>
+        <input type="age" id="age" name="age">
+        <br><br>
+
+        <label for="phone">Phone</label>
+        <input type="phone" id="phone" name="phone">
+        <br><br>
+
+        <label for="year">Year</label>
+        <select name="year" id="year">
+            <option value="first">First Year</option>
+            <option value="second">Second Year</option>
+            <option value="third">Third Year</option>
+
+        </select>
+        <br><br>
+ <button id="add">Add</button>
+    </form>
+
+
+     <form action="" id="upd">
+        <h3>Update Profile</h3>
+        <label for="name">Name</label>
+        <input type="text" name="name" id="upd_name">
+        <br><br>
+
+        <label for="age">Age</label>
+        <input type="age" id="age" name="upd_age">
+        <br><br>
+
+        <label for="phone">Phone</label>
+        <input type="phone" id="phone" name="upd_phone">
+        <br><br>
+
+        <label for="year">Year</label>
+        <select name="year" id="upd_year">
+            <option value="first">First Year</option>
+            <option value="second">Second Year</option>
+            <option value="third">Third Year</option>
+
+        </select>
+        <br><br>
+   <button id="upd_add">Add</button>
+    </form>
+  
+    <br><br>
+    <table  border="1" cellspacing="0px" cellpadding="20px">
+        <thead>
+            <tr>
+                 <th>No</th>
+                <th>Name</th>
+                <th>age</th>
+                <th>Phone</th>
+                <th>Year</th>
+                <th>Action</th>
+
+                
+
+            </tr>
+
+        </thead>
+
+        <tbody id="tbody"></tbody>
+    </table>
+
+    <script src="jquery-4.1.0.min.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $('#new').show();
+            $('#upd').hide();
+            let studentObject
+
+            $('#add').click(function(){
+            let userName=$("#name").val();
+            let userAge=$("#age").val();
+            let userPhone=$("#phone").val();
+            let userYear=$("#year").val();
+             studentObject={
+                name:userName,
+                age:userAge,
+                phone:userPhone,
+                year:userYear
+            }
+            let getItemOfLoacalStorage= localStorage.getItem('MyStudentsData');
+           let inputDataArray;
+            if(getItemOfLoacalStorage===null){
+                inputDataArray =[];
+            } else{
+               inputDataArray = JSON.parse(getItemOfLoacalStorage);
+            }
+           inputDataArray.push(studentObject);
+            let stringData = JSON.stringify(inputDataArray);
+         let localStorageData = localStorage.setItem('MyStudentsData',stringData);
+         
+        
+       running();
+         
+        })
+running();
+        function running(){
+            let table='';
+            let getLocalData = localStorage.getItem('MyStudentsData');
+            if(getLocalData){
+            let dataArray = JSON.parse(getLocalData);
+            
+            $.each(dataArray,function(i,v){
+               let name = v.name;
+               let age = v.age;
+               let phone = v.phone;
+               let year = v.year;
+
+               
+                
+               table +=`
+               <tr>
+                <td>${i+1}</td>
+                <td>${name}</td>
+                <td>${age}</td>
+                <td>${phone}</td>
+                <td>${year}</td>
+                <td>
+                    <button class="del" data-index="${i}" >Delete</button>
+                    <button class="edit" data-index="${i}" data-value="${v}">Edit</button>
+                    </td>
+                </tr>`;
+               
+  $('#tbody').html(table);
+            });   
+        };
+        }
+        $('#tbody').on('click','.del',function(){
+                let getIndexValue = $(this).data('index');
+                console.log(getIndexValue);
+            
+               let getLocalData=localStorage.getItem('MyStudentsData');
+               if(getLocalData){
+                let dataArray=JSON.parse(getLocalData);
+                dataArray.splice(getIndexValue,1);
+                let changeString=JSON.stringify(dataArray);
+              
+                let inputLocalData=localStorage.setItem('MyStudentsData',changeString);           
+        running();
+        };
+    });              
+        $('#tbody').on('click','.edit',function(){
+            $('#new').hide();
+            $('#upd').show();
+         let updName = $(this).data('name');
+         let updAge = $(this).data('age');
+         let updPhone= $(this).data('phone');
+         let updYear = $(this).data('year');
+         console.log(updAge,updName,updPhone,updYear);
+         
+         let name=$('#upd_name').val(updName);
+         let age=$('#upd_age').val(updAge);
+         let phone=$('#upd_phone').val(updPhone);
+         let year=$('#upd_year').val(updYear);
+         console.log(name,age,phone,year);
+        });
+        $('upd_add').click(function(){
+
+        let name = $('#upd_name').val();
+        let age = $('#upd_age').val();
+        let phone = $('#upd_phone').val();
+        let year = $('#upd_year').val();
+
+        let getLocalData=localStorage.getItem('MyStudentsData');
+        if(getLocalData){
+            let dataArray= JSON.parse(getLocalData);
+
+           dataArray[index].name=name;
+           dataArray[index].age=age;
+           dataArray[index].phone=phone;
+           dataArray[index].year=year;
+
+           let changeString=JSON.stringify(dataArray);
+           let inputLocalData = localStorage.setItem('MyStudentsData',changeString);
+           console.log(inputLocalData);
+
+           running();
+
+
+        }
+
+
+
+
+
+
+
+
+
+
+            
+        });
+        });
+
+    </script>
+</body>
+</html>

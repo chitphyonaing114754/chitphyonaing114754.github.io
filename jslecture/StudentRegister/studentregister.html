@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="studentregister.css">
+</head>
+<body>
+    <form action="login.php" name="studentListForm">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" class="name" placeholder="Enter your Name.">
+        <span id="emailError"></span>
+        <br><br>
+        <label for="email">Email</label>
+        <input type="email" name="Email" id="email" placeholder="Enter your email.">
+        <br><br>
+        <label for="password">Password</label>
+        <input type="password" name="Password" id="password" placeholder="Enter your passwords.">
+        <br><br>
+        <label for="address">Address</label>
+        <textarea name="Address" id="address"></textarea>
+        <br><br>
+        <button id="button" onclick="registerButton()">Register</button>
+        <br><br>
+
+        <table border=1 cellpadding=20px; cellspacing=0>
+            <thead>
+                <tr>
+                    <td>No</td>
+                    <td>Name</td>
+                    <td>Email</td>
+                    <td>Age</td>
+                    <td>Address</td>
+                </tr>
+            </thead>
+            <tbody id="tBody">
+            </tbody>
+        </table>
+    </form>
+    
+
+    <script>
+        
+
+
+        let studentListArray=[];
+        function registerButton(){
+        let nameTag=document.getElementById("name");
+        let emailTag=document.getElementById("email");
+        let passwordTag=document.getElementById("password");
+        let addressTag = document.getElementById("address");
+               nameTagValue=nameTag.value;
+            console.log(nameTagValue); 
+               
+                emailTagValue=emailTag.value;
+            console.log(emailTagValue); 
+         
+            passwordTagValue=passwordTag.value;
+            console.log(passwordTagValue); 
+        
+          addressTagValue=addressTag.value;
+            console.log(addressTagValue);
+        if(nameTagValue==""||nameTagValue==null){
+        document.querySelector('.name').setAttribute('style','border:1px solid red;');
+        document.getElementById('emailError').innerHTML = "Enter your name";
+
+        }
+          return false;
+       
+       
+        
+        
+        let studentListContainer = {
+            studentNames : nameTag,
+            studentEmails : emailTag,
+            studentPasswords : passwordTag,
+            studentAddresses : addressTag
+        }
+        studentListArray.push(studentListContainer);
+     
+        let showData="";
+        for(i=0;i<studentListArray.length;i++){
+         showData+=`
+            <tr>
+                <td>${i + 1}</td>
+                <td>${studentListArray[i].studentNames}</td>
+                <td>${studentListArray[i].studentEmails}</td>
+                <td>${studentListArray[i].studentPasswords}</td>
+                <td>${studentListArray[i].studentAddresses}</td>
+            </tr>
+         `
+        
+        let tBody = document.getElementById("tBody");
+        tBody.innerHTML =showData;
+        }
+
+       
+   
+    };
+
+    </script>
+</body>
+</html>

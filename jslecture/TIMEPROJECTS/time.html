@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time</title>
+    <link rel="stylesheet" href="time.css">
+</head>
+<body id="body">
+
+
+ 
+       <div class="time_container">
+
+         <div class="p_container">
+          <p id="date_date" class="same_tag"></p>
+          <p id="date_month" class="same_tag"></p>
+          <p id="date_year" class="same_tag"></p>
+        </div>
+        <p id="date_day" class="date_day"></p>
+   
+        <p id="date_hour" class="classHour"></p>
+        <p id="fomat" class="fomat"></p>
+       </div>
+
+
+
+    <script>
+
+
+function runningTime(){
+let date=new Date;
+let timeShow=document.getElementById("date_hour");
+let dateSecond = date.getSeconds();
+let dateMinute = date.getMinutes();
+let dateHour = date.getHours();
+
+let mdfSecond=dateSecond <10 ? "0"+dateSecond.toString() : dateSecond;
+let mdfMinute=dateMinute <10 ? "0"+dateMinute.toString() : dateMinute;
+let mdfHour=dateHour<10 ? "0"+dateHour.toString() : dateHour;
+
+let dateDay=document.getElementById("date_day");
+let showDateDay=date.getDay();
+if(showDateDay == 0){
+dateDay.innerText ="SUN";
+} else if(showDateDay ==1){
+    dateDay.innerText="MON"
+}
+else if(showDateDay ==2){
+    dateDay.innerText="TUE"
+}
+else if(showDateDay ==3){
+    dateDay.innerText="WED"
+}
+else if(showDateDay ==4){
+    dateDay.innerText="THU"
+}
+else if(showDateDay ==5){
+    dateDay.innerText="FRI"
+}
+else{
+    dateDay.innerText="SAT"
+};
+
+
+
+let showDate=mdfHour+":"+mdfMinute+":"+mdfSecond;
+
+
+timeShow.innerText =showDate;
+
+
+let hourTag =date.getHours();
+let fomat= document.getElementById("fomat");
+if(hourTag>=12){
+    fomat.innerText="PM";
+}else{
+    fomat.innerText="AM";
+
+};
+
+let date_Date=document.getElementById("date_date");
+let showDate_Date=date.getDate();
+date_Date.innerText=showDate_Date+"-";
+
+let date_month=document.getElementById("date_month");
+let showDate_month=date.getMonth();
+date_month.innerText=showDate_month+"-";
+
+let date_year=document.getElementById("date_year");
+let showDate_year=date.getFullYear();
+date_year.innerText=showDate_year;
+}
+setInterval(runningTime,1000);
+
+
+
+
+
+
+    </script>
+</body>
+</html>

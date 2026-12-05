@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>jQuery is funny!</h1>
+    <button id="click">Click</button>
+    <p id="p_id">This is p id</p>
+    <p id="p_select">This is p slect</p>
+    <p class="p_class">This is p class1</p>
+    <p class="p_class">This is p class2</p>
+
+
+    <p id="content1"></p>
+    <p id="content2"></p>
+    <button id="click">Click</button>
+
+    <input type="text" name=" " id="name">
+    <button id="add">Add</button>
+    <h2></h2>
+    <script src="jquery-4.1.0.min.js"></script>
+    <script>
+        $(document).ready( function (){
+            $("#p_id").click( function(){
+                $("p").hide(function(){
+                    alert("p Elements hide")
+                })
+            })
+            $("#click").click(function(){
+                $(".p_class").hide();
+            })
+
+
+            $("#click").click(function(){
+                let getText=$("#click").val();
+                console.log(getText)
+            })
+
+            $("#add").click(function(){
+                let name =$("#name").val();
+           
+            $("h2").text(name);
+             })
+
+
+
+
+        })
+
+
+    </script>
+</body>
+</html>

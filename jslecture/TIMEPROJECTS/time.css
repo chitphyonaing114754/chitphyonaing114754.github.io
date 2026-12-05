@@ -1,0 +1,38 @@
+body{
+    background-color:darkslategray;
+}
+*{
+    margin:0;
+    padding:0;
+}
+.classHour{
+    text-align:center;
+    font-size:45px;
+   
+}
+#fomat{
+   text-align: center;
+   margin-left:230px;
+   margin-top:-50px;
+   font-size: 20px;
+}
+.time_container{
+   margin-top:50px;
+}
+.same_tag{
+    font-size: 20px;
+}
+.p_container{
+  display: flex;
+  justify-content: center;
+  margin-bottom:15px;
+  margin-left:120px;
+
+}
+.date_day{
+    text-align: center;
+    margin-left:-180px;
+    margin-bottom:20px;
+    margin-top:-38px;
+    font-size: 20px;
+}
