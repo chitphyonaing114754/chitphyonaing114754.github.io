@@ -1,4 +1,12 @@
 /*nav*/
+@font-face {
+    font-family: "Oswald";
+    src: url(../Oswald/Oswald-VariableFont_wght.ttf);
+}
+
+*{
+    font-family: "Oswald";
+}
 
 .logo-size{
     width:100px;
@@ -77,6 +85,12 @@
     width:180px;
     height:190px;
     margin: 8px auto;
+}
+@media(max-width:540px){
+    .img-width{
+        width:120px;
+        height:125px;
+    }
 }
 .item-text{
     text-align:start;
@@ -170,6 +184,9 @@
     border:1px solid ;
     margin:16px auto;
 }
+
+
+
 @media(max-width:780px){
     .detial-img-width{ 
     width:75%;
@@ -189,12 +206,43 @@
         
     }
 
-};
+}
 
 /*End Detail Section*/
 
 
 /*Registor*/
+.img-w{
+    width:150px;
+}
 
+.form-width{
+width:50%;
+}
 
+@media(max-width:1024px){
+
+    .form-width{
+        width:75%;
+    }
+}
+@media(max-width:767px){
+
+    .form-width{
+        width:100%;
+    }
+
+   
+    
+    
+}
 /*End Registor*/
+
+/*checkout*/
+.button{
+    text-decoration: none;
+}
+.table-width{
+    width:98%;
+    margin:auto;
+}

@@ -2,14 +2,13 @@ $(document).ready(function(){
 
     let products =document.querySelectorAll(".card");
      let productsArray;
-     let opObject={};
+    
 
    
 
     
     $('.card').click(function(){
-      window.location.href='pages/detail.html';
-       
+      window.location.href='pages/detail.html'; 
 
         let id = this.querySelector("a").dataset.id;
         let name = this.querySelector("a").dataset.name;
@@ -29,7 +28,7 @@ $(document).ready(function(){
         }else{
          productsArray = JSON.parse(returnProductData);
         }
-        productObject={
+        let productObject={
             id:id,      
             name:name,
             price:price,
@@ -38,16 +37,6 @@ $(document).ready(function(){
             qty:1
         };
 
-        opObject={
-            id:productObject.id,
-            name:productObject.name,
-            price:productObject.price,
-            type:productObject.type,
-            image:productObject.image,
-            qty:productObject.qty,
-
-
-        }
 
         let status = true;
 
@@ -67,14 +56,29 @@ $(document).ready(function(){
  localStorage.setItem('ProductsData',changeStringProduct);
   
     })
-     $('#order').click(function(){               
+
+     
+$('#order').click(function(){ 
                 let opArray;
+                let opid=$(this).data('id');
+                let opname=$(this).data('name');
+                let opprice=$(this).data('price');
+                let opimage=this.querySelector('img').src;
                 let returnData = localStorage.getItem('OrderProductsData');
                 if(returnData == null){
                     opArray=[];
                 }else{
                     opArray = JSON.parse(returnData);
                 } 
+
+                let opObject={
+                    id:opid,
+                    name:opname,
+                    price:opprice,
+                    image:opimage,
+                    qty:1
+                };              
+
 
   let status = true;
         $.each(opArray,function(i,v){
@@ -91,9 +95,6 @@ $(document).ready(function(){
            
 
  let changeStringProduct = JSON.stringify(opArray);
- console.log(changeStringProduct)
- console.log( typeof changeStringProduct)
-
 localStorage.setItem('OrderProductsData',changeStringProduct);
 });
 

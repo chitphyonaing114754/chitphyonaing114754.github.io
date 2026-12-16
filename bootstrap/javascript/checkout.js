@@ -16,9 +16,6 @@ if(returnProductData){
         let price=v.price;
         let type=v.type;
         let qty=v.qty;
-    
-       
-
 
         checkTable +=`<tr>
         <td>${n++}</td>
@@ -26,13 +23,12 @@ if(returnProductData){
 
         <td>${name}</td>
         <td>${price}</td>
-        <td>${type}</td>
 
         <td>
-        <button class="btn-solid theme-secondary min" data-index="${i}">-</button>
+        <a class="button min" data-index="${i}">-</a>
         
         ${qty}
-        <button class="btn-solid theme-secondary max" data-index="${i}">+</button>
+        <a class="button max" data-index="${i}">+</a>
         </td>
         <td>${qty*price}</td>
 
