@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Detail Products</title>
+    <link rel="icon" href="../images/LOGO/WhatsApp Image 2026-12-07 at 1.13.56 PM.jpeg" >
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
  <link rel="stylesheet" href="../css/allproducts.css">
@@ -30,10 +32,10 @@
       <div class="drawer-body mb-2 ms-auto md:mb-0">
         <ul class="nav navbar-nav me-auto">
           <li class="nav-item">
-            <a class="nav-link"  href="../index.html">Home</a>
+            <a class="nav-link"  href="index.html">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="../allproducts.html">All Products</a>
+            <a class="nav-link" href="allproducts.html">All Products</a>
           </li>
           <li class="nav-item">
             <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
@@ -41,10 +43,10 @@
                <i class="fa-solid fa-angle-down"></i>
             </button>
             <div class="menu">
-              <a class="menu-item" href="#">Shirt</a>
-              <a class="menu-item" href="#">Pant</a>
+              <a class="menu-item" href="shirt.html">Shirt</a>
+              <a class="menu-item" href="pant.html">Pant</a>
      
-              <a class="menu-item" href="#">Shoes</a>
+              <a class="menu-item" href="shoe.html">Shoes</a>
             </div>
           </li>
           <li class="nav-item">
@@ -78,7 +80,7 @@
 </nav>
 <!--End nav-->
 
-<div class="container">
+<div class="container" id="detail">
     <div class="row">
       <div class="detail-product md:d-flex justify-content-around m-2 ">
         <div class="for-show-item "></div>
@@ -139,15 +141,18 @@
         
         </div>
 
-
+        <div id="detdil-qty">
+          
         <h4>Quantity</h4>
-          <button class=" button-width ">-</button>
+          <button class=" button-width min">-</button>
           <span class="product-qty"></span>
-          <button class=" button-width ">+</button>
-
+          <button class=" button-width max">+</button>
           <div class="mt-9">
             <a href="checkout.html"  id="order" class="btn-solid theme-secondary w-100">Add to Order</a>
           </div>
+        </div>
+
+
 
 
         </div>
@@ -168,7 +173,7 @@
 <!--footer-->
 <footer class="footer container">  
 
-  <div class="grid grid-cols-2 md:grid-cols-4">
+  <div class="grid grid-cols-2 w-75 m-auto md:grid-cols-4">
     <div>
       <img src="../images/LOGO/WhatsApp Image 2026-12-07 at 4.40.56 PM.jpeg " class="w-5" alt="">
       <p class="footer-text">This fashion store is only for men, </p>
@@ -178,18 +183,18 @@
       <h4>All Title</h4>
       <hr class="footer-hr">
 
-      <a href="../index.html" class="footer-title">Home</a>
-      <a href="" class="footer-title">Menu</a>
-      <a href="" class="footer-title">About</a>
-      <a href="" class="footer-title">link</a>
+    <a href="index.html" class="footer-title">Home</a>
+      <a href="allproducts.html" class="footer-title">All Products </a>
+      <a href="detail.html" class="footer-title">Detail</a>
+      <a href="checkout.html" class="footer-title">CheckOut</a>
     </div>
 
     <div>
-      <h4>Products</h4>
+      <h4>Menu</h4>
       <hr class="footer-hr"> 
-      <a href="" class="footer-title">Shirt</a>
-      <a href="" class="footer-title">Pant</a>
-      <a href="" class="footer-title">Shoe</a>
+      <a href="shirt.html" class="footer-title">Shirt</a>
+      <a href="pant.html" class="footer-title">Pant</a>
+      <a href="shoe.html" class="footer-title">Shoe</a>
     </div>
 
     <div>
@@ -215,5 +220,7 @@
 <script src="../jquery-4.1.0.min.js"></script>
 
 <script src="../javascript/detail.js"></script>
+<script src="../javascript/allproducts.js"></script>
+<script src="../javascript/checkout.js"></script>
 </body>
 </html>

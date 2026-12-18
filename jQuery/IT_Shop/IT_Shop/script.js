@@ -1,6 +1,5 @@
 $(document).ready(function(){
     $('.add-to-cart').click(function(){
-
         let id=$(this).data('id');
         let name=$(this).data('name');
         let price=$(this).data('price');

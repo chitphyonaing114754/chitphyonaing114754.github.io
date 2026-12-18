@@ -1,4 +1,8 @@
 $(document).ready(function(){
+    let n = 0;
+    if(n==0){
+        $('#detail').hide();
+    }
     let showProductImage =document.querySelector(".for-show-item");
     let showProductInfomation=document.querySelector(".for-product-infomation");
     
@@ -11,6 +15,10 @@ let opObject={};
     let returnProductData = localStorage.getItem('ProductsData');
     
     if(returnProductData){
+        n=1
+        if(n==1){
+            $('#detail').show();
+        }
         let dataArray = JSON.parse(returnProductData);
         $.each(dataArray,function(i,v) {
             let name = v.name;
@@ -37,11 +45,9 @@ let opObject={};
             productType.textContent =" "+ type;
 
             let producQty = $('.product-qty').html(qty);
-
-
             $(showProductImage).html(productImage);
-            $('.infomation').empty().append(productTitle,productPrice,productType);      
             
+            $('.infomation').empty().append(productTitle,productPrice,productType);      
               opObject = {
                     name:v.name,
                     price:v.price,
@@ -53,7 +59,6 @@ let opObject={};
         });        
         $('#order').click(function(){               
                 let opArray;
-
                 let returnData = localStorage.getItem('OrderProductsData');
                 if(returnData == null){
                     opArray=[];
@@ -63,7 +68,7 @@ let opObject={};
   let status = true;
         $.each(opArray,function(i,v){
             if(opObject.id == v.id){
-                v.qty++;
+              
                 status=false;
             }
          
@@ -76,9 +81,6 @@ let opObject={};
  let changeStringProduct = JSON.stringify(opArray);
 localStorage.setItem('OrderProductsData',changeStringProduct);
         });
-
-        
-       
 
 
        

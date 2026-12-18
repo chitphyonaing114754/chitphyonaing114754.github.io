@@ -6,7 +6,6 @@ if(returnProductData){
     let n=1;
     let dataArray = JSON.parse(returnProductData);
     let totalPrice;
-
     $.each(dataArray,function(i,v){
         let name=v.name;
         let image = document.createElement('img');
@@ -16,7 +15,6 @@ if(returnProductData){
         let price=v.price;
         let type=v.type;
         let qty=v.qty;
-
         checkTable +=`<tr>
         <td>${n++}</td>
         <td>${image.outerHTML}</td>
@@ -31,7 +29,6 @@ if(returnProductData){
         <a class="button max" data-index="${i}">+</a>
         </td>
         <td>${qty*price}</td>
-
         </tr>`;
 
 
@@ -92,11 +89,29 @@ function minAndmax(){
                 } 
             })
             checkTable();
+            count();
             
         }
     });
 }
 minAndmax();
 
+  count();
+    function count(){
+        let itemData = localStorage.getItem('OrderProductsData');
+     
+        if(itemData){
+            let itemArray = JSON.parse(itemData);
+            let count = 0;
+            $.each(itemArray,function(i,v){
+                count+=Number(v.qty);
+             
+                $('#count_item').text(count);
+            })
+        } else{
+            $('#count_item').text('0');
+        }
+
+    }
 
 });

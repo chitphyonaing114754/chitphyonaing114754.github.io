@@ -241,6 +241,12 @@ width:50%;
 /*checkout*/
 .button{
     text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+    color:rgb(235, 229, 229);
+}
+.max{
+    margin-top:2px;
 }
 .table-width{
     width:98%;

@@ -186,15 +186,25 @@ transform: translateY(-3px);
 /*fontawesome icon */
 .faicons{
    color:white;
-    font-size: 73px;
-    margin-bottom: 24px;
+    font-size: 71px;
+    margin-bottom: 26px;
 }
 .pant-img-width{
-    width:100px
+    width:100px;
+    margin-bottom:5px;
 
 }
+
 .icon:hover{
     transform: translateY(-3px);
+}
+@media(max-width:540px){
+    .icon{
+        width:60px;
+    }
+    .faicons{
+        margin-bottom:0px;
+    }
 }
 .margin{
     width:80%;

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Men Fashion Store</title>
+  <link rel="icon" href="../images/LOGO/WhatsApp Image 2026-12-07 at 1.13.56 PM.jpeg" >
+  <link rel="stylesheet" href="../css/index.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  <link rel="icon" href="../fontawesome-free-7.3.1-web/css/all.min.css">
+  <script src="../fontawesome-free-7.3.1-web/js/all.min.js"></script>
+</head>
+<body>
+  <!--NAVBAR-->
+  <nav class="navbar lg:navbar-expand bg-1 md:mx-4 position-sticky top-0 z-2">
+  <div class="container">
+  
+    <a class="navbar-logo" href="#">
+        <img src="../images/LOGO/WhatsApp Image 2026-12-07 at 4.40.56 PM.jpeg" alt="" class="logo-size">
+    </a>
+    
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarDrawerLabel">For Men Fashion Store</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body mb-2 ms-auto md:mb-0">
+        <ul class="nav navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="allproducts.html">All Products</a>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+              Menu
+               <i class="fa-solid fa-angle-down"></i>
+            </button>
+            <div class="menu">
+              <a class="menu-item" href="shirt.html">Shirt</a>
+              <a class="menu-item" href="pant.html">Pant</a>
+            
+              <a class="menu-item" href="shoe.html">Shoes</a>
+           
+            </div>
+              
+          </li>
+          <li class="nav-item">
+            <a href="detail.html" class="nav-link " >Product Detial</a>
+          </li>
+          <li class="nav-item">
+            <a href="checkout.html" class="nav-link " >CheckOut</a>
+          </li>
+        </ul>
+        <form class="hstack gap-2" role="search">
+          <input class="form-control input-width" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn-solid btn-icon theme-secondary" type="submit">
+             
+            <svg class="bi" width="16" height="16"><use href="#search" <i class="fa-solid fa-magnifying-glass"></i>/></svg>
+          </button>
+          
+
+          <li class="nav-item " >
+            <a href="regesiter.html" class="nav-link " ><i class="fa-solid fa-user nav-icon"></i></a>
+          </li>
+          <li class="nav-item position-relative">
+            <a href="checkout.html" class="nav-link " ><i class="fa-solid fa-cart-plus nav-icon"></i></a>
+             <span class="position-absolute w-50 top-0 start-100 translate-middle badge rounded-pill bg-danger" id="count_item">0</span>
+          </li>
+         
+        </form>
+      </div>
+    </dialog>
+  </div>
+</nav>
+<!--END navbar-->
+
+
+<!--Start Bunner-->
+<div id="carouselExample" class="carousel carousel-overlay banner-div-width slide auto" data-bs-autoplay="true">
+  <div class="carousel-inner rounded-5 " >
+    <div class="carousel-item active">
+      <img src="../images/BUNNER-IMG/bunner-4.jpg" class="d-block bunner-img-width" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="../images/BUNNER-IMG/bunner-1.jpg" class="d-block bunner-img-width" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="../images/BUNNER-IMG/bunner-2.avif" class="d-block bunner-img-width" alt="...">
+    </div>
+  </div>
+  <div class="about-text md:position-absolule" >
+    <h3>FOR MEN Fashion store.</h3>
+    <p>We have a lot of Fashion for MEN.</p>
+    <button class="btn bg-secondary about-button">About US</button>
+  </div>
+  <div class="carousel-overlay-controls d-flex justify-content-between container pattem md:mb-9 " data-bs-slide="true">
+    <div>
+      <button class="btn-icon btn-sm btn-subtle fg-contrast-inverse bg-inverse" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+    </div>
+
+    <div class="carousel-indicators z-0" >
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active fg-contrast-inverse bg-inverse" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2" class="fg-contrast-inverse bg-inverse"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3" class="fg-contrast-inverse bg-inverse"></button>
+    </div>
+    <div>
+      <button class="btn-icon btn-sm btn-subtle fg-contrast-inverse bg-inverse" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    
+  </div>
+</div>
+
+<!--end Bunner-->
+
+<!--for Sell Items-->
+<div class="product-container">
+  <div>
+ 
+    <h3 class="for-sell-title">For Sell</h3>
+    <hr class="for-sell-hr">
+  </div>
+   <div class="container row ">
+      <div class="grid text-center  grid-cols-2 md:grid-cols-3 lg:grid-cols-4 product-container-bottom" id="product-container">
+         <div class="card" style="max-width: 250px">
+            <img src="../images/t-shirt/t-shirt-4.webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">T-shirt</h4>
+              <p class="card-text item-text">Price:23000MMK</p>
+              <p class="item-text">pink-color T-shirt</p>
+             <a href="checkout.html" data-image="../images/t-shirt/t-shirt-4.webp" class="btn-solid theme-secondary addtocard" data-id="4" data-name="t-shirt" data-price="23000" data-type="shirt">Add to Card</a>
+            </div>
+        </div>
+
+          <div class="card" style="max-width: 250px">
+            <img src="../images/polo-shirts/shopping (3).webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">Polo-shirt</h4>
+              <p class="card-text item-text">Price:60000MMK</p>
+              <p class="item-text">smart shirt</p>
+             <a href="checkout.html" data-image="../images/polo-shirts/shopping (3).webp" class="btn-solid theme-secondary addtocard" data-id="22" data-name="polo-shirt" data-price="60000" data-type="shirt">Add to Card</a>
+            </div>
+        </div>
+
+
+        
+
+
+        
+
+        <div class="card" style="max-width: 250px">
+            <img src="../images/shoes/images (1).jpeg" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">Shoe</h4>
+              <p class="card-text item-text">Price:120000MMK</p>
+              <p class="item-text">brand shoe-3</p>
+             <a href="checkout.html" data-image="../images/shoes/images (1).jpeg" class="btn-solid theme-secondary addtocard" data-id="34" data-name="sport-shoe" data-price="120000" data-type="shoe">Add to Card</a>
+            </div>
+        </div>
+
+        
+
+        
+
+
+        <div class="card" style="max-width: 250px">
+            <img src="../images/t-shirt/t-shirt-9.webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">T-shirt</h4>
+              <p class="card-text item-text">Price:21500MMK</p>
+              <p class="item-text">sky-color T-shirt</p>
+             <a href="checkout.html" data-image="../images/t-shirt/t-shirt-9.webp" class="btn-solid theme-secondary addtocard" data-id="9" data-name="t-shirt" data-price="21500" data-type="shirt">Add to Card</a>
+            </div>
+        </div>
+
+
+        <div class="card" style="max-width: 250px">
+            <img src="../images/t-shirt/t-shirt-10.webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">T-shirt</h4>
+              <p class="card-text item-text">Price:31000MMK</p>
+              <p class="item-text">black&White T-shirt</p>
+             <a href="checkout.html" data-image="../images/t-shirt/t-shirt-10.webp" class="btn-solid theme-secondary addtocard" data-id="10" data-name="t-shirt" data-price="31000" data-type="shirt">Add to Card</a>
+            </div>
+        </div>
+
+
+      
+
+
+        <div class="card" style="max-width: 250px">
+            <img src="../images/pant/jean/jean-2.webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">Jean-Pant</h4>
+              <p class="card-text item-text">Price:42000MMK</p>
+              <p class="item-text">black-Jean</p>
+             <a href="checkout.html" data-image="../images/pant/jean/jean-2.webp"  class="btn-solid theme-secondary addtocard" data-id="12" data-name="jean-pant" data-price="42000" data-type="pant">Add to Card</a>
+            </div>
+        </div>
+
+
+        <div class="card" style="max-width: 250px">
+            <img src="../images/pant/jean/jean-3.webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">Jean-Pant</h4>
+              <p class="card-text item-text">Price:63000MMK</p>
+              <p class="item-text">sky-blue jean</p>
+             <a href="checkout.html" data-image="../images/pant/jean/jean-3.webp"  class="btn-solid theme-secondary addtocard" data-id="13" data-name="jean-pant" data-price="63000" data-type="pant">Add to Card</a>
+            </div>
+        </div>
+
+
+        <div class="card" style="max-width: 250px">
+            <img src="../images/pant/jean/jean-4.webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">Jean-Pant</h4>
+              <p class="card-text item-text">Price:64000MMK</p>
+              <p class="item-text">jean pant</p>
+             <a href="checkout.html" data-image="../images/pant/jean/jean-4.webp" class="btn-solid theme-secondary addtocard" data-id="14" data-name="jean-pant" data-price="64000" data-type="pant">Add to Card</a>
+            </div>
+        </div>
+
+
+      
+
+
+        <div class="card" style="max-width: 250px">
+            <img src="../images/pant/jean/jean-1.webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">Jean-Pant</h4>
+              <p class="card-text item-text">Price:45000MMK</p>
+              <p class="item-text">Jean carko</p>
+             <a href="checkout.html"  data-image="../images/pant/jean/jean-1.webp" class="btn-solid theme-secondary addtocard" data-id="11" data-name="jean-pant" data-price="45000" data-type="pant">Add to Card</a>
+            </div>
+        </div>
+        
+
+
+        
+
+        <div class="card" style="max-width: 250px">
+            <img src="../images/polo-shirts/shopping(10).webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">Polo-shirt</h4>
+              <p class="card-text item-text">Price:520000MMK</p>
+              <p class="item-text">White-color shirt</p>
+             <a href="checkout.html" data-image="../images/polo-shirts/shopping(10).webp" class="btn-solid theme-secondary addtocard" data-id="29" data-name="polo-shirt" data-price="52000" data-type="shirt">Add to Card</a>
+            </div>
+        </div>
+
+
+        <div class="card" style="max-width: 250px">
+            <img src="../images/shoes/images(10).jpg" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">Shoe</h4>
+              <p class="card-text item-text">Price:20000MMK</p>
+              <p class="item-text">brand shoe-4</p>
+             <a href="checkout.html" data-image="../images/shoes/images(10).jpg" class="btn-solid theme-secondary addtocard" data-id="35" data-name="sport-shoe" data-price="20000" data-type="shoe">Add to Card</a>
+            </div>
+        </div>
+
+        <div class="card" style="max-width: 250px">
+            <img src="../images/t-shirt/t-shirt-7.webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">T-shirt</h4>
+              <p class="card-text item-text">Price:20500MMK</p>
+              <p class="item-text">dark-blue-color T-shirt</p>
+             <a href="checkout.html" data-image="../images/t-shirt/t-shirt-7.webp" class="btn-solid theme-secondary addtocard" data-id="7" data-name="t-shirt" data-price="20500" data-type="shirt">Add to Card</a>
+            </div>
+        </div>
+
+        <div class="card" style="max-width: 250px" >
+            <img src="../images/t-shirt/t-shirt-2.webp" class="card-img-top img-width " alt="...">
+            <div class="card-body">
+              <h4 class="card-title item-text">T-shirt</h4>
+              <p class="card-text item-text">Price:21000MMK</p>
+              <p class="item-text">brown-color T-shirt</p>
+             <a href="checkout.html" data-image="../images/t-shirt/t-shirt-2.webp" class="btn-solid theme-secondary addtocard" data-id="2" data-name="t-shirt" data-price="21000" data-type="shirt">Add to Card</a>
+            </div>
+        </div>
+
+
+
+        
+
+
+
+          
+      </div>
+    </div>
+
+  <a class="show-all-button  btn-solid theme-secondary" href="allproducts.html">View All Items</a>
+</div>
+
+
+
+<!-- End for Sell Items-->
+
+<!--Second Banner-->
+<div class="second-banner">
+   <div class="sec-banner">
+    <img src="../images/BUNNER-IMG/bunner-3.avif" class="sec-banner-img" alt="">
+    <div class="about-text">
+    <h3>FOR MEN Fashion store.</h3>
+    <p>We have a lot of Fashion for MEN.</p>
+    <button class="btn bg-secondary about-button">About US</button>
+  </div>
+   </div>
+</div>
+
+<!-- End Second Banner-->
+
+
+
+
+
+
+<!--HOME Products-->
+<div class="product">
+  <h3 class="product-title">
+    Products
+  </h3>
+  <div class="grid margin" style="--bs-columns: 3;">
+    <div align="center">
+      <span inner-product-title>Shirt</span>
+      <hr class="inner-product-hr">
+      <a href="shirt.html">
+        <i class="fa-solid fa-shirt faicons icon"></i>
+      </a>
+      <p class="fs-xs">
+        We have TWO type for Shirt.
+      </p>
+      <p class="fs-xs">T-shirt & POLO-shirt</p>
+    </div>
+    <div align="center">
+        <span inner-product-title>Pant</span>
+      <hr class="inner-product-hr">
+      <a href="pant.html">
+        <img src="../images/BUNNER-IMG/images.jpeg" class="pant-img-width icon" alt="">
+      </a>
+      <p class="fs-xs">
+        We have TWO type for Pant.
+      </p>
+      <p class="fs-xs">Style-pant & Jean-pant</p>
+    </div >
+  <div align="center" >
+      <span inner-product-title>Shoe</span>
+      <hr class="inner-product-hr">
+      <a href="pages/shoe.html">
+        <img src="../images/BUNNER-IMG/images.png" class="pant-img-width icon" alt="">
+      </a>
+      <p class="fs-xs">
+        We have a lot of SHOE.
+      </p>
+  </div>
+</div>
+<!-- End HOME Products-->
+
+<hr class="bottom-hr">
+
+<!--Footer-->
+<footer class="footer container">  
+
+  <div class="row w-75 m-auto">
+    <div class=" grid grid-cols-2  md:grid-cols-4 m-auto">
+        <div>
+          <img src="../images/LOGO/WhatsApp Image 2026-12-07 at 4.40.56 PM.jpeg " class="w-5" alt="">
+          <p class="footer-text">This fashion store is only for men, </p>
+          <p class="footer-text">the goal is to bring more fashion into the daily life of men.</p>
+        </div>
+        <div class="all-title-width">
+          <h4>All Title</h4>
+          <hr class="footer-hr">
+
+   
+      <a href="index.html" class="footer-title">Home</a>
+      <a href="allproducts.html" class="footer-title">All Products</a>
+      <a href="detail.html" class="footer-title">Detail</a>
+      <a href="checkout.html" class="footer-title">CheckOut</a>
+    </div>
+
+    <div>
+      <h4>Menu</h4>
+      <hr class="footer-hr"> 
+      <a href="shirt.html" class="footer-title">Shirt</a>
+      <a href="pant.html" class="footer-title">Pant</a>
+      <a href="shoe.html" class="footer-title">Shoe</a>
+    </div>
+
+        <div class="w-50">
+          <h4>Contact Us</h4>
+          <hr class="footer-hr">
+
+          <p>
+            <i class="fa-solid fa-phone"></i>
+            +959697391286
+            
+          </p>
+          <p><i class="fa-solid fa-phone"></i>+959678278648</p>
+          <p><i class="fa-regular fa-envelope"></i>c.p.n114754@gmail.com</p>
+          </div>
+      </div>
+    </div>
+ 
+</footer>
+  
+<p align="center">2026 Copyright &copy; For Men Fashion Store. All reserved.</p>
+
+<!-- End Footer-->
+
+
+
+
+
+
+
+
+
+<script src="../jquery-4.1.0.min.js"></script>
+
+<script src="../javascript/index.js"></script>
+
+<script src="../javascript/allproducts.js"></script>
+
+<script src="../javascript/checkout.js"></script>
+
+
+    
+</body>
+</html>
