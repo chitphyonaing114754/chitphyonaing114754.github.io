@@ -6,14 +6,8 @@ $(document).ready(function(){
     let showProductImage =document.querySelector(".for-show-item");
     let showProductInfomation=document.querySelector(".for-product-infomation");
     
-
-   
-    
-
 let opObject={};
-
-    let returnProductData = localStorage.getItem('ProductsData');
-    
+    let returnProductData = localStorage.getItem('ProductsData');   
     if(returnProductData){
         n=1
         if(n==1){
@@ -27,14 +21,10 @@ let opObject={};
             let id = v.id;
             let image=v.image;
             let qty =v.qty;
-         
-
+       
             let productImage= document.createElement("img");
             productImage.classList.add("detial-img-width");
-            productImage.src=image;
-
-
-
+            productImage.src=v.image;
             let productTitle = document.createElement("p")
             productTitle.textContent = " "+ name;
 
@@ -56,7 +46,11 @@ let opObject={};
                     image:v.image,
                     qty:v.qty
                 }
-        });        
+        });
+
+      };
+        
+        
         $('#order').click(function(){               
                 let opArray;
                 let returnData = localStorage.getItem('OrderProductsData');
@@ -84,6 +78,6 @@ localStorage.setItem('OrderProductsData',changeStringProduct);
 
 
        
-    };
+  
 
 });

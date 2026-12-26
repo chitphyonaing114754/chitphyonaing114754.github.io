@@ -1,0 +1,96 @@
+
+.active-icon{
+    color:#d84545;
+}
+
+.custom-heartWish{
+    margin-left:39.3%;
+    margin-top:-21%;
+
+}
+.custom-heartWish-qty{
+     margin-left:39.3%;
+    margin-top:-11%;
+}
+.qty-button-position-wish{
+    margin-left:24px;
+}
+
+.card-body{
+position:relative;
+    height:100%;
+    width:230px;
+   
+   
+}
+
+
+.card-img-top{
+    width:190px;
+    height:200px;
+    margin:auto;
+    padding:5px
+}
+.opsition{
+    position: absolute;
+    right:16px;
+    bottom:14px;
+
+   
+
+}
+.heart-icon-done{
+color:rgb(241, 57, 57);
+position:absolute;
+top:5px;
+right:12px;
+border-color:black;
+border:1px;
+
+}
+
+.img-width{
+    width:150px;
+    height:100px;
+}
+@media(max-width:920px){
+    .card-img-top{
+        width:140px;
+        height:145px;
+        padding:8px 0 8px;
+    }
+    .card-body{
+        width:215px;
+    }
+    .card{
+    width:220px;
+    height:270px;
+}
+}
+
+@media(max-width:768px){
+    .card-body{
+        width:220px;
+    }
+    .card{
+        width:240px;
+        margin:auto;
+    }
+    .card-img-top{
+        width:120px;
+        height:130px;
+        padding:12px 0 8px;
+    }
+}
+.container{
+    width:100%;
+    margin:0 auto;
+    box-sizing:border-box;
+   
+}
+@media(max-width:540px){
+    .img-width{
+        width:100px;
+        height:75px;
+    }
+}

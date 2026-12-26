@@ -1,0 +1,15 @@
+.heart-icon{
+    font-size:18px;
+    height:25px;
+    
+}
+@media(max-width:540px){
+    .img-width{
+        width:120px;
+        height:125px;
+    }
+.logo-size{
+    width:55px;
+    height:35px;
+}
+}
