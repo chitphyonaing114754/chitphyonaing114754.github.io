@@ -22,9 +22,7 @@
     border-radius: 6px;
 }
 
- .item-container{  
-        margin-left:20px;
-    }
+ 
 .sec-banner-img{
     width:85%;
     object-fit: cover;
@@ -58,78 +56,9 @@
     color:red;
     border-radius: 5px;
 }
-@media(max-width:1022px){
-    .logo-size{
-        display:inline-block;
-        width:120px;
-        height:85px;
-        margin:4px 0 24px;
-      position: relative;
-      top:4px;
-      left:40%;
-    
 
-    }
-     .item-container{  
-        margin:auto;
-    }
 
-    .sec-banner-img{
-        object-fit:fill;
-        border-radius: 15px;
-        width:75vw;
-        height:64vh;
-    }
-    .bunner-img-width{
-        width:100vw;
-        height:62vh;
-        margin:auto;
-        margin-left:25px;
-        
-    }
 
-  
-    .ul-nav{
-        width:485px;
-    }
-    .container{
-        width:100vw;
-        margin:auto;
-    }
-    .custom-nav{
-        width:100vw;
-        display: block;
-    }
-}
-
-@media(max-width:806px){
-    .logo-size{
-        width:100px;
-        height:60px;
-      display: inline;
-    
-        margin:0px;
-    }
- 
-    .bunner-img-width{
-        width:85vw;
-        height:54vh;
-        margin:auto;
-        border-radius: 6px;
-        
-    }
-     .sec-banner-img{
-        object-fit:fill;
-        border-radius: 5px;
-        width:90vw;
-        height:44%;
-        margin-top:30px;
-    }
-    .custom-nav{
-        display: flex;
-        justify-content: space-between;
-    }
-}
 
 /*End navbar*/
 
@@ -189,7 +118,7 @@
     margin:auto;
   }
     .container{
-        width:95%;
+        width:95vw;
     } 
 }
 
@@ -208,7 +137,7 @@ transform: translateY(-3px);
     margin:24px 0px 6px;
 }
 .for-sell-hr{
-    width:150px;
+    width:50px;
     height:2px;
     border:1px;
     background-color: white;
@@ -235,7 +164,7 @@ transform: translateY(-3px);
     margin:5px 0 22px;
 }
 .bunner-img-width{
-    height:85%;
+    height:35%;
 }
 .product{
   margin-top:-34px; 
@@ -251,14 +180,16 @@ transform: translateY(-3px);
 }
 
 .show-all-button{
-    
+    display: block;
     text-decoration: none;
     color:black;
+    width:112px;
     border:1px solid rgb(56, 14, 241);
     border-radius:15px;
     padding:8px 12px;
-    margin:14px 0px 18px;
-    margin-left:44%;
+    margin:14px 0 48px 44.7%;
+
+    
 }
 
 .show-all-button:hover{
@@ -283,16 +214,88 @@ transform: translateY(-3px);
 .heart-icon:hover{
     color:#b6b5b5;
 }
+@media(max-width:1022px){
+    .logo-size{
+        display:inline-block;
+        width:120px;
+        height:85px;
+        margin:4px 0 24px;
+      position: relative;
+      top:4px;
+      left:40%;
+    
 
-@media(max-width:986px){
-    .heart-icon{
-        left:-145px;
+    }
+  .show-all-button{
+    margin-left:49%;
+  }
+
+    .sec-banner-img{
+        object-fit:fill;
+        border-radius: 15px;
+        width:75vw;
+        height:64vh;
+    }
+    .bunner-img-width{
+        width:100vw;
+        height:62vh;
+        margin:auto;
+        margin-left:25px;
+        
+    }
+
+  
+    .ul-nav{
+        width:485px;
+    }
+    .container{
+        width:95vw;
+        margin:auto;
+    }
+    .custom-nav{
+        width:100vw;
+        display: block;
     }
 }
+
 @media(max-width:1286px){
     .heart-icon{
         font-size: 12px;
         left:149px;
+    }
+
+}
+@media(max-width:986px){
+    .heart-icon{
+       
+    }
+    .show-all-button{
+        margin-left:44%;
+    }
+}
+@media(max-width:782px){
+    .logo-size{
+        width:100px;
+        height:60px;
+      display: inline;
+      margin:0px;
+    }
+    .bunner-img-width{
+        width:85vw;
+        height:45vh;
+        margin:auto;
+        border-radius: 6px;
+    }
+     .sec-banner-img{
+        object-fit:fill;
+        border-radius: 5px;
+        width:90vw;
+        height:44%;
+        margin-top:30px;
+    }
+    .custom-nav{
+        display: flex;
+        justify-content: space-between;
     }
 }
 @media(max-width:540px){
@@ -300,7 +303,22 @@ transform: translateY(-3px);
         position:absolute;
        top:152px;       
         left:auto;
-         right:8px;
+        right:8px;
+    }
+    .show-all-button{
+        margin-left:37%;
+    }
+    .bunner-img-width{
+        width:96%;
+        height:210px;
+    }
+    .container{
+        width:96%;
+    }
+    #product-container{
+        width:100%;
+        margin:0;
+        padding:0;
     }
 }
 /* End for Sell item*/
@@ -416,5 +434,10 @@ height:175px;
 }
 .all-title-width{
     width:90px;
+}
+
+.contact-icon{
+    color:white;
+    font-size:18px;
 }
 /* End footer*/

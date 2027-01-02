@@ -9,14 +9,13 @@ if(returnProductData){
     $.each(dataArray,function(i,v){
         let name=v.name;
         let image = document.createElement('img');
-        image.style.width = "45px";
-        image.style.height = "50px";
+        image.style.width = "43px";
+        image.style.height = "45px";
         image.src=v.image;
         let price=v.price;
         let type=v.type;
         let qty=v.qty;
         checkTable +=`<tr>
-        <td>${n++}</td>
         <td>${image.outerHTML}</td>
 
         <td>${name}</td>
@@ -36,8 +35,6 @@ if(returnProductData){
          let changeStringProduct=JSON.stringify(dataArray);
         localStorage.setItem('OrderProductsData',changeStringProduct);
     });
-
-
 }
 };
 
@@ -57,7 +54,7 @@ function minAndmax(){
                     if(v.qty == 0){
                         let ans = confirm('Are you sure remove');
                         if(ans){
-                            dataArray.splice[index,1];
+                            dataArray.splice(index,1);
                         }else{
                             v.qty=1;
                         }
@@ -114,5 +111,14 @@ minAndmax();
         }
 
     }
+
+
+    $('#orderDone').click(function(){
+        let ans = confirm('Are You Sure Order');
+        if(ans){
+            localStorage.clear('OrderProductsData');
+            window.location.href='index.html'
+        }
+    })
 
 });

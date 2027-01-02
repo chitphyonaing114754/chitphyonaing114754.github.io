@@ -6,11 +6,11 @@ $(document).ready(function(){
   
 
         $('.card').click( function(){
-              window.location.href='detail.html'
-            let id = this.querySelector("a").dataset.id;
-            let name = this.querySelector("a").dataset.name;
-            let price = this.querySelector("a").dataset.price;
-            let type =this.querySelector("a").dataset.type;
+            window.location.href="detail.html"
+            let id = this.querySelector('a').dataset.id;
+            let name = this.querySelector('a').dataset.name;
+            let price = this.querySelector('a').dataset.price;
+            let type =this.querySelector('a').dataset.type;
             let image =this.querySelector('img').src;
            
 
@@ -29,6 +29,7 @@ $(document).ready(function(){
                 qty:1
 
             };
+            console.log(id,price,name,type,image)
                 productsArray.push(productObject);                        
     let changeStringProduct = JSON.stringify(productsArray);
     localStorage.setItem('ProductsData',changeStringProduct);
@@ -70,8 +71,8 @@ $(document).ready(function(){
  })
 
 $('.heart-icon').click(function(){
-    let favouriteProductCard = $(this).closest('.card');
-    let addtocardButton = favouriteProductCard.find(".addtocard");
+let favouriteProductCard = $(this).closest('.card');
+let addtocardButton = favouriteProductCard.find(".addtocard");
  let id=addtocardButton.attr('data-id');
  let name=addtocardButton.attr('data-name');
  let price=addtocardButton.attr('data-price');

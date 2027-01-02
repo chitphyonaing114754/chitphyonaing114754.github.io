@@ -21,7 +21,7 @@ let opObject={};
             let id = v.id;
             let image=v.image;
             let qty =v.qty;
-       
+       console.log(name,id,price,type)
             let productImage= document.createElement("img");
             productImage.classList.add("detial-img-width");
             productImage.src=v.image;
